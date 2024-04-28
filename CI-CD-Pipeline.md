@@ -1,6 +1,7 @@
+# CI/CD Pipeline
 # Step1 -
 URL: https://www.jenkins.io/doc/book/installing/linux/ -- Install Java
-``
+``shell
 sudo apt update
 sudo apt install fontconfig openjdk-17-jre
 java -version
