@@ -57,6 +57,26 @@ curl localhost:8080
   ### Step10
   ![image](https://github.com/alimhalinew/devops/assets/38875893/e650b3c5-4d7b-45de-bbc6-31b39f503e4c)
 
+### Step11
+![image](https://github.com/harishshakya05/devops/assets/86288257/361d4746-01fb-46ff-8916-f12595a02217))
+
+### Step12
+
+![image](https://github.com/harishshakya05/devops/assets/86288257/fb22f4bf-d7d3-42af-8c62-9e1754c3dc5d)
+![image](https://github.com/harishshakya05/devops/assets/86288257/54997727-a48c-4007-98e3-124db940c290)
+![image](https://github.com/harishshakya05/devops/assets/86288257/5098d1ac-0840-48df-881a-1aeb7ec6eb87)
+![image](https://github.com/harishshakya05/devops/assets/86288257/091b9b19-c8cb-4e70-9ca8-bf6be934879f)
+![image](https://github.com/harishshakya05/devops/assets/86288257/8b3eb6ce-abe5-453a-aa7d-69f0f4c61824)
+
+### Step13
+![image](https://github.com/harishshakya05/devops/assets/86288257/2bcb7dc6-f236-4d31-be73-c3042b5196cb)
+
+### Step14
+![image](https://github.com/harishshakya05/devops/assets/86288257/6aa9e4ce-d6b7-4fd5-8d11-c9287e1eab29)
+![image](https://github.com/harishshakya05/devops/assets/86288257/eb02967c-3385-4e99-813a-b2df622e9399)
+
+
+
 
 
 
