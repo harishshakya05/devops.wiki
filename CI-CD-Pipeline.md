@@ -83,6 +83,12 @@ curl localhost:8080
 ### Step16
 ![image](https://github.com/harishshakya05/devops/assets/86288257/ab5488bc-2097-4f1c-aade-29527c573b0e)
 
+### Step17
+  - install docker
+  ```shell
+    sudo apt-get install docker.io docker-compose -y
+  ```
+![image](https://github.com/harishshakya05/devops/assets/86288257/25a36395-a1cb-4cb6-9b80-8fe7a723d087)
 
 
 
