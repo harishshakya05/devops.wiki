@@ -98,6 +98,19 @@ echo "code build done"
 docker-compose up -d
 echo "code deployed"
 
+### Step19
+![image](https://github.com/harishshakya05/devops/assets/86288257/5fa98266-4335-49fe-9754-92f1a1d2ed3b)
+
+### Step20
+![image](https://github.com/harishshakya05/devops/assets/86288257/ee8269a5-0a5e-4508-ac63-b499bae63f8f)
+
+### Step21
+```
+sudo usermod -aG docker $USER    
+sudo usermod -aG docker jenkins
+sudo systemctl restart docker
+sudo systemctl restart jenkins
+```
 
 
 
