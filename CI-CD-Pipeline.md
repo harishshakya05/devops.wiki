@@ -58,7 +58,7 @@ curl localhost:8080
   ![image](https://github.com/alimhalinew/devops/assets/38875893/e650b3c5-4d7b-45de-bbc6-31b39f503e4c)
 
 ### Step11
-![image](https://github.com/harishshakya05/devops/assets/86288257/361d4746-01fb-46ff-8916-f12595a02217))
+![image](https://github.com/harishshakya05/devops/assets/86288257/23391da2-5c36-4732-9cba-2e062534bc03)
 
 ### Step12
 
