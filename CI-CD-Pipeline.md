@@ -90,6 +90,13 @@ curl localhost:8080
   ```
 ![image](https://github.com/harishshakya05/devops/assets/86288257/25a36395-a1cb-4cb6-9b80-8fe7a723d087)
 
+### Step18
+echo "#####CI CD Pipeline started####"
+echo "code clone done"
+docker build . -t django-notes-app:latest
+echo "code build done"
+docker-compose up -d
+echo "code deployed"
 
 
 
