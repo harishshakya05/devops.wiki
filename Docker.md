@@ -101,14 +101,23 @@ docker run -d -p 8000:8000 node-app:latest
 ```
 ![image](https://github.com/harishshakya05/devops/assets/86288257/aa2ed77d-5f45-4bdc-aa99-bba6a6712177)
 
-# Step17: To check running docker container
+# Step17: now go to security and add 8000 port in inbound rule
+
+![image](https://github.com/harishshakya05/devops/assets/86288257/b3702142-8d00-474d-8b2a-a2fe50c7e4e2)
+
+
+# Step18: To check running docker container
 ```
 docker ps
 ```
 ![image](https://github.com/harishshakya05/devops/assets/86288257/203c27c3-fc97-4152-b82b-d5af2c43adf5)
 
-```
-# Step18: To run docker container
-```
+
+# Step19: now can check in browser
 
 ![image](https://github.com/harishshakya05/devops/assets/86288257/c7dbb9ec-d4af-4f05-94e6-231b952c5f76)
+
+# Step20: To kill docker container
+```
+docker kill <docker id>
+```
