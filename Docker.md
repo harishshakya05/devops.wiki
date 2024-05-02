@@ -64,3 +64,19 @@ To clone project from git
 git clone https://github.com/harishshakya05/node-todo-cicd.git
 ```
 ![image](https://github.com/harishshakya05/devops/assets/86288257/f39fa2cc-c10e-46a8-9787-7565191b1f00)
+
+# Step11: to remove already exist docker file
+remove Dockerfile 
+```
+rm Dockerfile 
+```
+![image](https://github.com/harishshakya05/devops/assets/86288257/4b9a746f-6ba1-43ec-95ef-cabd87e676f3)
+
+# Step12: create docker file
+```
+vim Dockerfile 
+```
+
+# Step13: create docker image
+![image](https://github.com/harishshakya05/devops/assets/86288257/d437f906-9334-4290-aefe-dca2c34edde6)
+
