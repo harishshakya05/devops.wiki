@@ -52,5 +52,15 @@ To reboot
 ```
 sudo reboot
 ```
+Now you can see docker ps command is working
 ![image](https://github.com/harishshakya05/devops/assets/86288257/61bf8e4a-b593-4dd5-8ad1-b17cf911ae6c)
 
+# Step9: create docker-projects directory for creating projects
+![image](https://github.com/harishshakya05/devops/assets/86288257/ac1d414a-599f-4ad2-9b46-910d52e50001)
+
+# Step10: create node-app for node project
+To clone project from git 
+```
+git clone https://github.com/harishshakya05/node-todo-cicd.git
+```
+![image](https://github.com/harishshakya05/devops/assets/86288257/f39fa2cc-c10e-46a8-9787-7565191b1f00)
