@@ -76,7 +76,15 @@ rm Dockerfile
 ```
 vim Dockerfile 
 ```
+![image](https://github.com/harishshakya05/devops/assets/86288257/8a8852b1-c5ac-4e0a-b214-1666c48bb71c)
+
 
 # Step13: create docker image
 ![image](https://github.com/harishshakya05/devops/assets/86288257/d437f906-9334-4290-aefe-dca2c34edde6)
+
+# Step14: To see docker image
+```
+docker images 
+```
+![image](https://github.com/harishshakya05/devops/assets/86288257/ff0d2e94-6492-4186-b8b2-5376eab994e4)
 
