@@ -41,7 +41,7 @@ sudo usermod -aG docker $USER
 ![image](https://github.com/harishshakya05/devops/assets/86288257/114452e1-0657-475f-818c-ff3f57aeffea)
 ![image](https://github.com/harishshakya05/devops/assets/86288257/5695a07a-fd34-4a5a-b8f8-c1fa843089d8)
 
-# Step7:
+# Step7: To reboot server
 To reboot 
 ```
 sudo reboot
