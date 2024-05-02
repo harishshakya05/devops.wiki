@@ -80,7 +80,10 @@ vim Dockerfile
 
 
 # Step13: create docker image
-![image](https://github.com/harishshakya05/devops/assets/86288257/d437f906-9334-4290-aefe-dca2c34edde6)
+```
+docker build -t node-app:latest .
+```
+![image](https://github.com/harishshakya05/devops/assets/86288257/8f47199f-1f87-4915-b24e-34e86f1a1866)
 
 # Step14: To see docker image
 ```
@@ -88,3 +91,24 @@ docker images
 ```
 ![image](https://github.com/harishshakya05/devops/assets/86288257/ff0d2e94-6492-4186-b8b2-5376eab994e4)
 
+# Step15: To remove docker image
+```
+docker rmi -f <image id>
+```
+# Step16: To run docker container
+```
+docker run -d -p 8000:8000 node-app:latest
+```
+![image](https://github.com/harishshakya05/devops/assets/86288257/aa2ed77d-5f45-4bdc-aa99-bba6a6712177)
+
+# Step17: To check running docker container
+```
+docker ps
+```
+![image](https://github.com/harishshakya05/devops/assets/86288257/203c27c3-fc97-4152-b82b-d5af2c43adf5)
+
+```
+# Step18: To run docker container
+```
+
+![image](https://github.com/harishshakya05/devops/assets/86288257/c7dbb9ec-d4af-4f05-94e6-231b952c5f76)
